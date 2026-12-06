@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme-header-dark.png">
-    <img src="docs/assets/readme-header-light.png" alt="SurroundSense — green radar icon and project name" width="640">
+    <img src="docs/assets/readme-header-light.png" alt="SurroundSense — green radar icon and project name" width="407">
   </picture>
 </p>
 
