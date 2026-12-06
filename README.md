@@ -115,7 +115,3 @@ Python code is located at python/plot_lidar.py
 The serial stream uses comma-separated `key=value` fields: `distance`, `yaw`, `direction`, `object`, and `gyro`. The firmware caps distance at 70 cm and reports an object as detected below that limit.
 
 The README header is a new documentation composition of the existing app icon and project name, using the app's Arial typography. Light and dark variants are stored under `docs/assets/`.
-
-## Credits
-
-The app's welcome screen credits **Geinel Niño Dungao**.
